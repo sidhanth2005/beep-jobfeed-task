@@ -1,0 +1,5 @@
+- Broke: normalize_city missed mixed-case aliases, min_years took max range value, dedupe was case-sensitive.
+- Changed: fixed normalize_city, min_years, and dedupe in jobfeed/feed.py without touching tests/.
+- Added: search(jobs, city, role_contains, fresher_only) sorted newest first by posted_on, plus FastAPI GET /jobs.
+- Threw away: database persistence, pagination, auth, and frontend UI to stay within 60-90 mins.
+- Honest limit: did not add fuzzy matching or multi-field ranking beyond title and company substring search.
