@@ -6,11 +6,11 @@
 
 > Fresher job feed and search API built on `data/jobs.json` (325 records) in Python and FastAPI.
 
-![Beep Job Feed Banner](assets/pipeline-banner.png)
+![Beep Job Feed Overview](assets/card-overview.png)
 
 ## Architecture Flow
 
-![Pipeline Architecture Flow](assets/api-architecture.png)
+![Pipeline Architecture Flow](assets/card-pipeline.png)
 
 1. `load()` reads `data/jobs.json` (325 listings)
 2. `normalize_city()`, `min_years()`, and `dedupe()` clean data and filter freshers
@@ -19,7 +19,7 @@
 
 ## Tests & API Verification
 
-![Tests and API Verification](assets/test-preview.png)
+![Tests and API Verification](assets/card-tests.png)
 
 - **Fixed:** Case-insensitive city alias lookup (`normalize_city`), lower experience bound (`min_years`), and case/city-normalized deduplication (`dedupe`) in `jobfeed/feed.py` (`tests/` untouched).
 - **Added:** `search()` sorted newest first by `posted_on`, FastAPI `GET /jobs` in `app.py`, `requirements.txt`, and `NOTES.md`.
